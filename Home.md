@@ -38,12 +38,12 @@ The full quick start links at [here](quickstart.md).
 
 # Full Configuration
 
-Configuration [link](configuration.md).
+Configuration [link](configuration).
 
 # Design
 
-[Design ](design.md)documents.
+[Design ](design)documents.
 
 # FAQ
 
-[FAQ](faq.md).
+[FAQ](faq).

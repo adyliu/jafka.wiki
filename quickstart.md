@@ -1,5 +1,6 @@
 # Quick start
 
+[Home](Home)
 
 ##Step 1: Download the latest package
 
@@ -157,3 +158,5 @@ Maybe you want to start many brokers/producers/consumers. OK, just do it. (Tips:
 
 ----
 **It's just simple, right? Just have a try!**
+
+[Home](Home)
