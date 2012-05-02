@@ -6,7 +6,7 @@ Jafka mq is a fast distributed publish-subscribe messaging system.
 
 # Install
 
-## Maven usage:
+## Maven usage
 
     <dependency>
       <groupId>com.sohu.jafka</groupId>
@@ -14,9 +14,9 @@ Jafka mq is a fast distributed publish-subscribe messaging system.
       <version>1.0-rc7</version>
     </dependency>
 
-## Other usage:
+## Other usage
 
-### Client dependencies:
+### Client dependencies
 *    jafka 1.0-rc7+
 *    zkclient 1.0+ https://github.com/adyliu/zkclient
 *    zookeeper 3.3.0+ http://zookeeper.apache.org
@@ -24,7 +24,7 @@ Jafka mq is a fast distributed publish-subscribe messaging system.
 *    jackson 1.8.0+ http://jackson.codehaus.org/
 *    mx4j-tools 3.0.1+ [Optional]
 
-### Server dependencies:
+### Server dependencies
 *    jafka
 *    zkclient
 *    log4j
@@ -33,3 +33,17 @@ Jafka mq is a fast distributed publish-subscribe messaging system.
 
 
 # Guick start
+
+The full quick start links at [here](quickstart.md).
+
+# Full Configuration
+
+Configuration [link](configuration.md).
+
+# Design
+
+[Design ](design.md)documents.
+
+# FAQ
+
+[FAQ](faq.md).
