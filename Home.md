@@ -34,7 +34,7 @@ Jafka mq is a fast distributed publish-subscribe messaging system.
 
 # Guick start
 
-The full quick start links at [here](quickstart.md).
+The full quick start links at [here](quickstart).
 
 # Full Configuration
 
