@@ -1,8 +1,19 @@
 Jafka mq is a fast distributed publish-subscribe messaging system.
 
 # Overview
+* https://github.com/adyliu/jafka
+* 271KB single jar
+* 3.5MB with all dependencies and configurations
+* So simple, so fast
 
-
+# Future
+* A full kafka clone (http://incubator.apache.org/kafka)
+* Persisten messaging with O(1)
+* Constant time performance even with TB messages
+* High-throughput (100k/s messages0
+* Distributed messaging system (producers/brokers/consumers)
+* Auto load balancing
+* Simple message format 
 
 # Install
 
@@ -47,3 +58,8 @@ Configuration [link](wiki/configuration).
 # FAQ
 
 [FAQ](wiki/faq).
+
+
+# History
+
+[Full History](wiki/history)
