@@ -1,49 +1,23 @@
-Jafka mq is a fast distributed publish-subscribe messaging system.
+## Overview
+Jafka mq is a distributed publish-subscribe messaging system cloning from [Apache Kafka](http://incubator.apache.org/kafka/).
 
-# Overview
+So it has following features:
 
+* Persistent messaging with O(1) disk structures that provide constant time performance even with many TB of stored messages.
+* High-throughput: even with very modest hardware single broker can support hundreds of thousands of messages per second.
+* Explicit support for partitioning messages over broker servers and distributing consumption over a cluster of consumer machines while maintaining per-partition ordering semantics.
+* Simple message format for many language clients.
 
+If you are interesting in [scala](http://www.scala-lang.org/), please using the origin kafka at [apache](http://incubator.apache.org/kafka/). Also it has git repository at [github](https://github.com/apache/kafka/).
 
-# Install
-
-## Maven usage
-
-    <dependency>
-      <groupId>com.sohu.jafka</groupId>
-      <artifactId>jafka</artifactId>
-      <version>1.0-rc7</version>
-    </dependency>
-
-## Other usage
-
-### Client dependencies
-*    jafka 1.0-rc7+
-*    zkclient 1.0+ https://github.com/adyliu/zkclient
-*    zookeeper 3.3.0+ http://zookeeper.apache.org
-*    log4j 1.2+  http://logging.apache.org/log4j/
-*    jackson 1.8.0+ http://jackson.codehaus.org/
-*    mx4j-tools 3.0.1+ [Optional]
-
-### Server dependencies
-*    jafka
-*    zkclient
-*    log4j
-*    mx4j-tools [Optional]
-*    jopt-simple [Optional]    
-
-
-# Guick start
-
-The full quick start links at [here](wiki/quickstart).
-
-# Full Configuration
-
-Configuration [link](wiki/configuration).
-
-# Design
-
-[Design ](wiki/design)documents.
-
-# FAQ
-
-[FAQ](wiki/faq).
+## [Document](wiki/document)
+* [Quick start](wiki/quickstart)
+* [Hello world](wiki/helloworld)
+* [Configuration](wiki/configuration)
+* [Installation](wiki/install)
+* [Performance](wiki/performance)
+* [JMX](wiki/jmx)
+* [Client](wiki/client)
+* [Design](wiki/design)
+* [Issues](https://github.com/adyliu/jafka/issues)
+* [History](wiki/history)

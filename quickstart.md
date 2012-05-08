@@ -1,6 +1,6 @@
 # Quick start
 
-[Home](Home)
+[Document](document)>> Quick start
 
 ##Step 1: Download the latest package
 
@@ -62,6 +62,20 @@ We get the result:
 
     bin/run-console.sh demo.client.StaticBrokerSender
     send 100000 message cost: 685 ms
+
+### write a consumer client
+
+
+    SimpleConsumer consumer = new SimpleConsumer("127.0.0.1", 9092);
+    //
+    long offset = 0;
+    while (true) {
+        FetchRequest request = new FetchRequest("test", 0, offset);
+        for (MessageAndOffset msg : consumer.fetch(request)) {
+            System.out.println(Utils.toString(msg.message.payload(), "UTF-8"));
+            offset = msg.offset;
+        }
+    }
 
 ------
 
@@ -159,4 +173,5 @@ Maybe you want to start many brokers/producers/consumers. OK, just do it. (Tips:
 ----
 **It's just simple, right? Just have a try!**
 
-[Home](Home)
+----
+Language: [English](quickstart) | [Simple Chinese](quickstart.zh_CN)
