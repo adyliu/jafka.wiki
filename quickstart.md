@@ -4,11 +4,11 @@
 
 ##Step 1: Download the latest package
 
-Download source: [jafka-1.0-rc7.tgz](https://github.com/downloads/adyliu/jafka/jafka-1.0-rc7.tgz.md)
+Download source: [jafka-1.0.tgz](https://github.com/downloads/adyliu/jafka/jafka-1.0.tgz)
 
-    wget https://github.com/downloads/adyliu/jafka/jafka-1.0-rc7.tgz
-    tar xzf jafka-1.0-rc7.tgz
-    cd jafka-1.0-rc7
+    wget https://github.com/downloads/adyliu/jafka/jafka-1.0.tgz
+    tar xzf jafka-1.0.tgz
+    cd jafka-1.0
 
 ##Step 2: Start the server
 

@@ -6,12 +6,12 @@
 
 最新的发行版地址在：https://github.com/adyliu/jafka/downloads
 
-    $wget https://github.com/downloads/adyliu/jafka/jafka-1.0-rc7.tgz
-    $tar xzf jafka-1.0-rc7.tgz
-    $cd jafka-1.0-rc7
+    $wget https://github.com/downloads/adyliu/jafka/jafka-1.0.tgz
+    $tar xzf jafka-1.0.tgz
+    $cd jafka-1.0
 
 可选配置，设置一个环境变量。
-    $export $JAFKA_HOME=/opt/apps/jafka-1.0-rc7
+    $export $JAFKA_HOME=/opt/apps/jafka-1.0
 以下假设所有操作目录都在$JAFKA_HOME下。
 
 ##Step 2: 启动服务端

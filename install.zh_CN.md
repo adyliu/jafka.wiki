@@ -5,13 +5,13 @@
     <dependency>
       <groupId>com.sohu.jafka</groupId>
       <artifactId>jafka</artifactId>
-      <version>1.0-rc7</version>
+      <version>1.0</version>
     </dependency>
 
 ## 其它用法
 
 ### 客户端依赖
-*    jafka 1.0-rc7+
+*    jafka 1.0+
 *    zkclient 1.0+ https://github.com/adyliu/zkclient
 *    zookeeper 3.3.0+ http://zookeeper.apache.org
 *    log4j 1.2+  http://logging.apache.org/log4j/
