@@ -29,3 +29,7 @@ If you are interesting in [scala](http://www.scala-lang.org/), please using the 
 * [Design](wiki/design)
 * [Issues](https://github.com/adyliu/jafka/issues)
 * [History](wiki/history)
+
+
+
+[Keywords: jafka, kafka, messaging system, mq, jafka mq, sohu]

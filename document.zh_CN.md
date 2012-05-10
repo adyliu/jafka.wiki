@@ -10,6 +10,9 @@
 * [设计文档](design.zh_CN)
 * [Bug列表](https://github.com/adyliu/jafka/issues)
 * [更新历史](history.zh_CN)
+* [路线图](roadmap.zh_CN)
 
 ----
 Language: [English](document) | [Simple Chinese](document.zh_CN)
+
+[Keywords: jafka, kafka, messaging system, mq, jafka mq, sohu]
