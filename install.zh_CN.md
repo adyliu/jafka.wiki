@@ -45,7 +45,10 @@
 * Linux x86_64
 * Windows x86
 * Windows x86_64(由于社区版不提供64位版本，因此使用32位运行）
+
+
 如果是其他版本的操作系统，下载完整的服务包，只需要替换下面对应版本的jafka/jafka64以及optional/*.so文件即可。
+
     bin
     ├── jafka
     ├── jafka64
@@ -88,24 +91,28 @@
       remove       Uninstall.
       dump         Request a Java thread dump if running.
 
-以命令行方式运行只需要在任何目录下执行下面命令即可：
+以命令行方式运行只需要在任何目录下执行下面命令即可
+
     ./run.sh console
 
-以后台服务方式运行，只需要执行：
+以后台服务方式运行，只需要执行
+
     ./run.sh start
 
-随时都可以查看服务状态，包括没有运行或者运行异常：
+随时都可以查看服务状态，包括没有运行或者运行异常
+
     ./run.sh status
 
-停止正在运行的服务：
+停止正在运行的服务
+
     ./run.sh stop
 
 ### Linux x86_32
 
 32位的Linux需要将run.sh中的
 
-    WRAPPER_CMD="./jafka"
-    #WRAPPER_CMD="./jafka64"
+    #WRAPPER_CMD="./jafka"
+    WRAPPER_CMD="./jafka64"
 
 替换成
 
@@ -120,7 +127,7 @@
 
 Windows直接双击jafka.exe即可以命令行方式运行。
 
-[完整帮助](http://wrapper.tanukisoftware.com/doc/english/launch-win.html)：
+[完整帮助](http://wrapper.tanukisoftware.com/doc/english/launch-win.html)
 
     jafka -?
 
