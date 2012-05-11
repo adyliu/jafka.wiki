@@ -4,6 +4,8 @@
 
 ##Step 1: 下载最新的安装包
 
+完整的[安装指南](install.zh_CN)在这里。
+
 最新的发行版地址在：https://github.com/adyliu/jafka/downloads
 
     $wget https://github.com/downloads/adyliu/jafka/jafka-1.0.tgz

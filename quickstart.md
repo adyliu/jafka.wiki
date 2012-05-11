@@ -4,6 +4,8 @@
 
 ##Step 1: Download the latest package
 
+Full installation guide is [here](install.zh_CN).
+
 Download source: [jafka-1.0.tgz](https://github.com/downloads/adyliu/jafka/jafka-1.0.tgz)
 
     wget https://github.com/downloads/adyliu/jafka/jafka-1.0.tgz
