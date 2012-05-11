@@ -1,4 +1,6 @@
 #JMX
+[Document](document)>>JMX
+----
 
 ##Configuration
 

@@ -1,4 +1,6 @@
 #JMX
+[文档](Document.zh_CN)>>JMX
+----
 
 ##配置
 

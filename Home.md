@@ -18,7 +18,8 @@ Jafka mq is a distributed publish-subscribe messaging system cloning from [Apach
 
 If you are interesting in [scala](http://www.scala-lang.org/), please using the origin kafka at [apache](http://incubator.apache.org/kafka/). Also it has git repository at [github](https://github.com/apache/kafka/).
 
-# [Document](wiki/document)
+# [Document](wiki/document) | [中文版](wiki/document.zh_CN)
+
 * [Quick start](wiki/quickstart)
 * [Hello world](wiki/helloworld)
 * [Configuration](wiki/configuration)

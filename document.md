@@ -1,18 +1,20 @@
 ## Document
 
 * [Quick start](quickstart)
-* [Hello world](helloworld)
-* [Configuration](configuration)
+* [Hello world](helloworld)*
+* [Configuration](configuration)*
 * [Installation](install)
-* [Performance](performance)
+* [Performance](performance)*
 * [JMX](jmx)
-* [Client](client)
-* [Design](design)
+* [Client](client)*
+* [Design](design)*
 * [Issues](https://github.com/adyliu/jafka/issues)
 * [History](history)
 * [RoadMap](roadmap)
 
 
+----
+ * not finished
 
 ----
 Language: [English](document) | [Simple Chinese](document.zh_CN)
