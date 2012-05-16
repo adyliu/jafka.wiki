@@ -134,12 +134,14 @@ Jafka配置参数格式类似于java.util.Properties，因此这些参数可以�
 和发送消息类似，消费消息也有两种方式：
 
 1. 直接配置消费消息
-  * 在这种情况下最少的配置参数是:
+
+在这种情况下最少的配置参数是:
     
     构造com.sohu.jafka.consumer.SimpleConsumer.SimpleConsumer对象只需要两个参数: host,port
 
-1. 使用zookeeper
-  * 在这种情况下最少的配置参数是：
+2. 使用zookeeper
+
+在这种情况下最少的配置参数是：
 
     groupid=adyliu
     zk.connect=localhost:2181
