@@ -71,6 +71,7 @@ Jafka配置参数格式类似于java.util.Properties，因此这些参数可以�
 * topic.flush.intervals.ms
 * log.default.flush.scheduler.interval.ms
 * log.default.flush.interval.ms
+  * 每次强制刷新log文件的时间间隔
 * topic.partition.count.map
 * log.rolling.strategy
 
@@ -161,7 +162,9 @@ Jafka配置参数格式类似于java.util.Properties，因此这些参数可以�
 * socket.buffersize
 * fetchsize
 * fetcher.backoff.ms
+  * 每次抓取之后如果没有抓取到增加抓取时间间隔的毫秒数
 * fetcher.backoff.ms.max
+  * 增加抓取时间间隔的最大毫秒数
 * autocommit.enable
 * autocommit.interval.ms
 * queuedchunks.max
