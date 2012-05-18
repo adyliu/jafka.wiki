@@ -165,6 +165,33 @@ Windows直接双击jafka.exe即可以命令行方式运行。
 *    jackson 1.8.0+ http://jackson.codehaus.org/
 *    mx4j-tools 3.0.1+ [Optional]
 
+----
+
+## 源码安装
+
+如果是源码安装，可采用下面的步骤。（适用于1.1+ 版本）
+
+###1. 下载源代码
+
+    git clone https://adyliu@github.com/adyliu/jafka.git
+
+或者
+
+    wget -O jafka.zip https://github.com/adyliu/jafka/zipball/master
+    unzip jafka.zip
+
+###2. 编译
+
+    mvn clean package assembly:single -Dmaven.test.skip=true
+
+或者运行下单元测试
+
+    mvn clean package assembly:single
+
+###3. 安装
+
+现在在target/目录下就得到了打包好的安装包jafka-1.x-all.tar.gz。
+安装步骤和上面下载发行版安装包相同。
 
 ----
 Language: [English](install) | [Simple Chinese](install.zh_CN)
