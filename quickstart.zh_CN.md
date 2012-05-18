@@ -20,7 +20,7 @@
 
 这里启动一个单进程的服务端，使用默认的配置启动即可。由于一些路径使用了相对路径，因此需要在jafka的主目录下运行。
 
-    $bash bin/server-single.sh config/server-single.properties
+    $bash bin/server.sh conf/server-single.properties
 默认情况下，无需任何配置即可运行服务端。这时服务端会将9092端口绑定到所有网卡上。
 
 ##Step 3: 发送消息
