@@ -7,7 +7,7 @@
 * [性能测试](performance.zh_CN)*
 * [JMX](jmx.zh_CN)
 * [跨语言客户端](client.zh_CN)*
-* [设计文档](design.zh_CN)*
+* [设计文档](design.zh_CN)
 * [Bug列表](https://github.com/adyliu/jafka/issues)
 * [更新历史](history.zh_CN)
 * [路线图](roadmap.zh_CN)
