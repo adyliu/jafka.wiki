@@ -1,7 +1,7 @@
 #安装指南
 [文档](document.zh_CN)>>安装指南
 ----
-*1.0版本参考* install.zh_CN.1.0
+*1.0版本参考* [install.zh_CN.1.0](install.zh_CN.1.0)
 
 ## 下载服务包
 
