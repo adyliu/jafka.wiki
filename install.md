@@ -1,7 +1,7 @@
 #Installation
 [Document](document)>>Installation
 ----
-*v1.0 old document* install.1.0
+*v1.0 old document* [install.1.0](install.1.0)
 
 ## Download the package
 
