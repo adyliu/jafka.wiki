@@ -8,20 +8,26 @@
 
 最新的发行版地址在：https://github.com/adyliu/jafka/downloads
 
-    $wget https://github.com/downloads/adyliu/jafka/jafka-1.0.tgz
-    $tar xzf jafka-1.0.tgz
-    $cd jafka-1.0
+    $wget https://github.com/downloads/adyliu/jafka/jafka-1.1.0.tgz
+    $tar xzf jafka-1.1.0.tgz
+    $cd jafka-1.1.0
 
 可选配置，设置一个环境变量。
-    $export $JAFKA_HOME=/opt/apps/jafka-1.0
+    $export $JAFKA_HOME=/opt/apps/jafka-1.1.0
 以下假设所有操作目录都在$JAFKA_HOME下。
 
 ##Step 2: 启动服务端
 
 这里启动一个单进程的服务端，使用默认的配置启动即可。由于一些路径使用了相对路径，因此需要在jafka的主目录下运行。
 
-    $bash bin/server.sh conf/server-single.properties
+    $bash bin/server.sh conf/server.properties
 默认情况下，无需任何配置即可运行服务端。这时服务端会将9092端口绑定到所有网卡上。
+
+1.1.0版本以后可以使用自带的wrapper运行。
+
+    $./run.sh console
+
+更多运行方式参考[安装指南](install.zh_CN)
 
 ##Step 3: 发送消息
 

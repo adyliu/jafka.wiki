@@ -4,17 +4,23 @@
 
 ##Step 1: Download the latest package
 
-Full installation guide is [here](install.zh_CN).
+Full installation guide is [here](install).
 
-Download source: [jafka-1.0.tgz](https://github.com/downloads/adyliu/jafka/jafka-1.0.tgz)
+Download : https://github.com/adyliu/jafka/downloads
 
-    wget https://github.com/downloads/adyliu/jafka/jafka-1.0.tgz
-    tar xzf jafka-1.0.tgz
-    cd jafka-1.0
+    wget https://github.com/downloads/adyliu/jafka/jafka-1.1.0.tgz
+    tar xzf jafka-1.1.0.tgz
+    cd jafka-1.1.0
 
 ##Step 2: Start the server
 
-    bash bin/server-single.sh config/server-single.properties
+    bash bin/server-single.sh config/server.properties
+
+You can run this using wrapper after v1.1.0.
+
+    ./run.sh console
+
+More running method at [Install](install)
 
 ##Step 3: Send some messages
 
