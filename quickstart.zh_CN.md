@@ -154,11 +154,11 @@ Jafka 使用zookeeper进行自动broker寻址以及消费者负载均衡。
 
 测试时可以使用一个单进程的zookeeper用于替换zookeeper集群。
 
-    $bin/zookeeper-server.sh config/zookeeper.properties 
+    $bin/zookeeper-server.sh conf/zookeeper.properties 
 
 ###(2)启动Jafka服务端
 
-    $bin/server-single.sh config/server.properties 
+    $bin/server-single.sh conf/server.properties 
     [2012-04-24 12:29:56,526] INFO Starting Jafka server... (com.sohu.jafka.server.Server.java:68)
     [2012-04-24 12:29:56,532] INFO starting log cleaner every 60000 ms (com.sohu.jafka.log.LogManager.java:155)
     [2012-04-24 12:29:56,552] INFO connecting to zookeeper: 127.0.0.1:2181 (com.sohu.jafka.server.Zookeeper.java:80)

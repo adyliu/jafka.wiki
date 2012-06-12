@@ -14,7 +14,7 @@ Download : https://github.com/adyliu/jafka/downloads
 
 ##Step 2: Start the server
 
-    bash bin/server-single.sh config/server.properties
+    bash bin/server-single.sh conf/server.properties
 
 You can run this using wrapper after v1.1.0.
 
@@ -93,11 +93,11 @@ Jafka use zookeeper to auto-config brokers and consumers.
 ###(1)First start a zookeeper server. 
 We use a single-node zookeeper instance for test.
 
-    bin/zookeeper-server.sh config/zookeeper.properties 
+    bin/zookeeper-server.sh conf/zookeeper.properties 
 
 ###(2)Second start the Jafka server.
 
-    bin/server-single.sh config/server.properties 
+    bin/server-single.sh conf/server.properties 
     [2012-04-24 12:29:56,526] INFO Starting Jafka server... (com.sohu.jafka.server.Server.java:68)
     [2012-04-24 12:29:56,532] INFO starting log cleaner every 60000 ms (com.sohu.jafka.log.LogManager.java:155)
     [2012-04-24 12:29:56,552] INFO connecting to zookeeper: 127.0.0.1:2181 (com.sohu.jafka.server.Zookeeper.java:80)
