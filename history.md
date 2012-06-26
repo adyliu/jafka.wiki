@@ -2,6 +2,27 @@
 
 [Document](document)>> History
 
+2012-06-25: v1.2.0
+------
+
+* Add Topic creator command [Issues 4](https://github.com/adyliu/jafka/issues/4)
+* Add a watcher tool to show the consumer's status [Issues 5](https://github.com/adyliu/jafka/issues/5)
+* Add Topic deleter command [Issues 7](https://github.com/adyliu/jafka/issues/7)
+* Ignore IntelliJ IDEA project files [Issues 6](https://github.com/adyliu/jafka/issues/6)
+* Add password checking for some operations [Issues 8](https://github.com/adyliu/jafka/issues/8)
+* Support partitions number for each broker in config mode [Issues 9](https://github.com/adyliu/jafka/issues/9)
+* Refactor a producer interface [Issues 10](https://github.com/adyliu/jafka/issues/10)
+* Add a utf-8 string produer [Issues 11](https://github.com/adyliu/jafka/issues/11)
+* Add packaging builder script [Issues 12](https://github.com/adyliu/jafka/issues/12)
+* A simple message dumper script [Issues 13](https://github.com/adyliu/jafka/issues/13)
+* Fixed Rebalance failed problem [Issues 14](https://github.com/adyliu/jafka/issues/14)
+
+
+2012-05-29: v1.1.1
+------
+
+* Fixed rebalance failed while messages are overstocked.
+
 2012-05-27: v1.1.0
 ------
 *Full compatibility with v1.0*

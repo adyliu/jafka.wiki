@@ -8,12 +8,12 @@
 
 最新的发行版地址在：https://github.com/adyliu/jafka/downloads
 
-    $wget https://github.com/downloads/adyliu/jafka/jafka-1.1.0.tgz
-    $tar xzf jafka-1.1.0.tgz
-    $cd jafka-1.1.0
+    $wget https://github.com/downloads/adyliu/jafka/jafka-1.2.0.tgz
+    $tar xzf jafka-1.2.0.tgz
+    $cd jafka-1.2.0
 
 可选配置，设置一个环境变量。
-    $export $JAFKA_HOME=/opt/apps/jafka-1.1.0
+    $export $JAFKA_HOME=/opt/apps/jafka-1.2.0
 以下假设所有操作目录都在$JAFKA_HOME下。
 
 ##Step 2: 启动服务端
@@ -122,10 +122,6 @@ producer-console.sh有一些参数，这可以通过执行下面的命令得到�
     
 最后发送消息只需要调用producer.send()即可。上述例子中循环发送100次。
 
-下面是某次发送的结果：
-
-    $bin/run-console.sh demo.client.StaticBrokerSender
-    send 100000 message cost: 685 ms
 
 ### 消息接受者
 

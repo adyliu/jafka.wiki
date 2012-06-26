@@ -5,27 +5,26 @@
 
 ## 下载服务包
 
-下载地址：https://github.com/downloads/adyliu/jafka/jafka-1.1.0.tgz
+下载地址：https://github.com/downloads/adyliu/jafka/jafka-1.2.0.tgz
 目录结构:
 
-    jafka-1.1.0
-    |-- LICENSE
-    |-- VERSION
+    jafka-1.2.0
     |-- bin
+    |   |-- admin-console.sh
     |   |-- consumer-console.sh
     |   |-- dumper.sh
     |   |-- env.sh
     |   |-- getoffset-console.sh
     |   |-- jafka
+    |   |-- jafka64
     |   |-- jafka.conf
     |   |-- jafka.exe
-    |   |-- jafka64
     |   |-- log4j.properties
     |   |-- optional
     |   |   |-- libwrapper-linux-x86-32.so
     |   |   |-- libwrapper-linux-x86-64.so
-    |   |   |-- wrapper-windows-x86-32.dll
-    |   |   `-- wrapper.jar
+    |   |   |-- wrapper.jar
+    |   |   `-- wrapper-windows-x86-32.dll
     |   |-- producer-console.sh
     |   |-- run.sh
     |   |-- server.sh
@@ -33,22 +32,22 @@
     |   `-- zookeeper-server.sh
     |-- conf
     |   |-- log4j.properties.in
-    |   |-- producer.properties
-    |   |-- server-single.properties
     |   |-- server.properties
     |   `-- zookeeper.properties
     |-- data
     |-- lib
     |   |-- jackson-core-asl-1.8.5.jar
     |   |-- jackson-mapper-asl-1.8.5.jar
-    |   |-- jafka-1.1.0.jar
+    |   |-- jafka-1.2.0.jar
     |   |-- jopt-simple-4.3.jar
     |   |-- log4j-1.2.16.jar
     |   |-- optional
     |   |   `-- mx4j-tools-3.0.1.jar
     |   |-- zkclient-1.0.jar
     |   `-- zookeeper-3.3.5.jar
-    `-- logs
+    |-- LICENSE
+    |-- logs
+    `-- VERSION
 
 
 其中bin目录存放启动脚本，conf目录存放配置文件，data目录存放数据，lib目录存放依赖库，logs目录存放日志，VERSION文件存放版本信息。
@@ -60,11 +59,11 @@
 
 在运行之前，建议将jafka.conf中得JAFKA_HOME环境变量修改位绝对路径，减少不必要的麻烦。例如：
     
-    set.JAFKA_HOME=/opt/apps/jafka-1.1.0
+    set.JAFKA_HOME=/opt/apps/jafka-1.2.0
 
 或者
 
-    set.JAFKA_HOME=C:\jafka-1.1.0
+    set.JAFKA_HOME=C:\jafka-1.2.0
 
 ### Linux x86_64
 
@@ -151,7 +150,7 @@ Maven中央仓库地址: http://repo1.maven.org/maven2/com/sohu/jafka/jafka/
 ### 其它用法
 
 #### 客户端依赖包
-*    jafka 1.0+
+*    jafka 1.2+
 *    zkclient 1.0+ https://github.com/adyliu/zkclient
 *    zookeeper 3.3.5+ http://zookeeper.apache.org
 *    log4j 1.2+  http://logging.apache.org/log4j/

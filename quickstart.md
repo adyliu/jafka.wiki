@@ -8,13 +8,13 @@ Full installation guide is [here](install).
 
 Download : https://github.com/adyliu/jafka/downloads
 
-    wget https://github.com/downloads/adyliu/jafka/jafka-1.1.0.tgz
-    tar xzf jafka-1.1.0.tgz
-    cd jafka-1.1.0
+    wget https://github.com/downloads/adyliu/jafka/jafka-1.2.0.tgz
+    tar xzf jafka-1.2.0.tgz
+    cd jafka-1.2.0
 
 ##Step 2: Start the server
 
-    bash bin/server-single.sh conf/server.properties
+    bash bin/server.sh conf/server.properties
 
 You can run this using wrapper after v1.1.0.
 
@@ -66,10 +66,6 @@ Now we start the consumer to see these messages.
         }
     }
 
-We get the result:
-
-    bin/run-console.sh demo.client.StaticBrokerSender
-    send 100000 message cost: 685 ms
 
 ### write a consumer client
 

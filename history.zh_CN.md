@@ -2,9 +2,30 @@
 
 [文档](document.zh_CN)>> 更新历史
 
+2012-06-25: v1.2.0
+------
+
+* 增加创建Topic的命令 [Issues 4](https://github.com/adyliu/jafka/issues/4)
+* 增加监控Topic消费情况的工具 [Issues 5](https://github.com/adyliu/jafka/issues/5)
+* 添加删除Topic的命令 [Issues 7](https://github.com/adyliu/jafka/issues/7)
+* 忽略IntelliJ IDEA工程文件 [Issues 6](https://github.com/adyliu/jafka/issues/6)
+* 支持密码验证某些操作 [Issues 8](https://github.com/adyliu/jafka/issues/8)
+* 手动配置broker时支持默认分区数配置 [Issues 9](https://github.com/adyliu/jafka/issues/9)
+* 重构发送消息的接口 [Issues 10](https://github.com/adyliu/jafka/issues/10)
+* 添加一个默认发送字符串的消息发送者 [Issues 11](https://github.com/adyliu/jafka/issues/11)
+* 添加生成完整完整包的脚本 [Issues 12](https://github.com/adyliu/jafka/issues/12)
+* 添加一个导出字符串消息的脚本工具 [Issues 13](https://github.com/adyliu/jafka/issues/13)
+* 修复消费自动分配（负载均衡）失败的问题 [Issues 14](https://github.com/adyliu/jafka/issues/14)
+
+
+2012-05-29: v1.1.1
+------
+
+* 修复消息积压时负载均衡失败的问题 
+
 2012-05-27: v1.1.0
 ------
-*完全兼容v1.0版本*
+* 完全兼容v1.0版本*
 
 服务端：
 

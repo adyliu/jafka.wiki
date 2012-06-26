@@ -7,28 +7,27 @@
 
 Download address:
  
- https://github.com/downloads/adyliu/jafka/jafka-1.1.0.tgz
+ https://github.com/downloads/adyliu/jafka/jafka-1.2.0.tgz
 
 Unpack it. The directory tree likes this:
 
-    jafka-1.1.0
-    |-- LICENSE
-    |-- VERSION
+    jafka-1.2.0
     |-- bin
+    |   |-- admin-console.sh
     |   |-- consumer-console.sh
     |   |-- dumper.sh
     |   |-- env.sh
     |   |-- getoffset-console.sh
     |   |-- jafka
+    |   |-- jafka64
     |   |-- jafka.conf
     |   |-- jafka.exe
-    |   |-- jafka64
     |   |-- log4j.properties
     |   |-- optional
     |   |   |-- libwrapper-linux-x86-32.so
     |   |   |-- libwrapper-linux-x86-64.so
-    |   |   |-- wrapper-windows-x86-32.dll
-    |   |   `-- wrapper.jar
+    |   |   |-- wrapper.jar
+    |   |   `-- wrapper-windows-x86-32.dll
     |   |-- producer-console.sh
     |   |-- run.sh
     |   |-- server.sh
@@ -36,22 +35,23 @@ Unpack it. The directory tree likes this:
     |   `-- zookeeper-server.sh
     |-- conf
     |   |-- log4j.properties.in
-    |   |-- producer.properties
-    |   |-- server-single.properties
     |   |-- server.properties
     |   `-- zookeeper.properties
     |-- data
     |-- lib
     |   |-- jackson-core-asl-1.8.5.jar
     |   |-- jackson-mapper-asl-1.8.5.jar
-    |   |-- jafka-1.1.0.jar
+    |   |-- jafka-1.2.0.jar
     |   |-- jopt-simple-4.3.jar
     |   |-- log4j-1.2.16.jar
     |   |-- optional
     |   |   `-- mx4j-tools-3.0.1.jar
     |   |-- zkclient-1.0.jar
     |   `-- zookeeper-3.3.5.jar
-    `-- logs
+    |-- LICENSE
+    |-- logs
+    `-- VERSION
+
 
 * bin: running script
 * conf: some configurations
@@ -67,11 +67,11 @@ Extend package only includes Linux/Windows OS. See the full documents from [Java
 Do some clean work recommend. Change the relative path of 'JAFKA_HOME' enviroment variable to absolute path.
 For example(Linux):
     
-    set.JAFKA_HOME=/opt/apps/jafka-1.1.0
+    set.JAFKA_HOME=/opt/apps/jafka-1.2.0
 
 Or(Windows)
 
-    set.JAFKA_HOME=C:\jafka-1.1.0
+    set.JAFKA_HOME=C:\jafka-1.2.0
 
 ### Linux x86_64
 
@@ -157,7 +157,7 @@ Package in maven repository: http://repo1.maven.org/maven2/com/sohu/jafka/jafka/
 ### Other users
 
 #### Dependency jars
-*    jafka 1.0+
+*    jafka 1.2.0+
 *    zkclient 1.0+ https://github.com/adyliu/zkclient
 *    zookeeper 3.3.5+ http://zookeeper.apache.org
 *    log4j 1.2+  http://logging.apache.org/log4j/
