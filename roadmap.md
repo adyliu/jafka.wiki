@@ -3,12 +3,7 @@
 [Document](document)>>Road Map
 ====
 
-Recent work:
-* producer returns back message offset
-* more jmx support(include log segments)
-* using [Java Wrapper Service](http://wrapper.tanukisoftware.com/) for scripts
-* add a daily file rollover strategy
-
+Move to [https://github.com/adyliu/jafka/issues?labels=Improvement&page=1&state=open](https://github.com/adyliu/jafka/issues?labels=Improvement&page=1&state=open)            
 
 ----
 Language: [English](roadmap) | [Simple Chinese](roadmap.zh_CN)
