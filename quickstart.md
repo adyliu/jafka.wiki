@@ -8,9 +8,9 @@ Full installation guide is [here](install).
 
 Download : https://github.com/adyliu/jafka/downloads
 
-    wget https://github.com/downloads/adyliu/jafka/jafka-1.2.0.tgz
-    tar xzf jafka-1.2.0.tgz
-    cd jafka-1.2.0
+    wget https://github.com/downloads/adyliu/jafka/jafka-1.2.1.tgz
+    tar xzf jafka-1.2.1.tgz
+    cd jafka-1.2.1
 
 ##Step 2: Start the server
 

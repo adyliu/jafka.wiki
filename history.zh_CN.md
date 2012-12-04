@@ -2,6 +2,19 @@
 
 [文档](document.zh_CN)>> 更新历史
 
+2012-12-04: v1.2.1
+-----
+
+* 错误的数据目录导致启动失败 [Issues 23](https://github.com/adyliu/jafka/issues/23)
+* python监控脚本中添加最后消费的时间
+* 处理错误的topic名称 [Issues 24](https://github.com/adyliu/jafka/issues/24)
+* 增加log4j的JMX的管理 [Issues 25](https://github.com/adyliu/jafka/issues/25)
+* 服务端检测消息的大小 [Issues 26](https://github.com/adyliu/jafka/issues/26)
+* 修正消息分片错误的问题 [Issues 18](https://github.com/adyliu/jafka/issues/18)
+* 更新zkclient至2.0版本，同时支持zookeeper 3.3/3.x [Issues 27](https://github.com/adyliu/jafka/issues/27)
+* 更新jackson至1.9.9版本
+* 修正一些其它的代码警告信息
+
 2012-06-25: v1.2.0
 ------
 

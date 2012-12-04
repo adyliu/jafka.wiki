@@ -5,10 +5,10 @@
 
 ## 下载服务包
 
-下载地址：https://github.com/downloads/adyliu/jafka/jafka-1.2.0.tgz
+下载地址：https://github.com/downloads/adyliu/jafka/jafka-1.2.1.tgz
 目录结构:
 
-    jafka-1.2.0
+    jafka-1.2.1
     |-- bin
     |   |-- admin-console.sh
     |   |-- consumer-console.sh
@@ -38,7 +38,7 @@
     |-- lib
     |   |-- jackson-core-asl-1.8.5.jar
     |   |-- jackson-mapper-asl-1.8.5.jar
-    |   |-- jafka-1.2.0.jar
+    |   |-- jafka-1.2.1.jar
     |   |-- jopt-simple-4.3.jar
     |   |-- log4j-1.2.16.jar
     |   |-- optional
@@ -59,11 +59,11 @@
 
 在运行之前，建议将jafka.conf中得JAFKA_HOME环境变量修改位绝对路径，减少不必要的麻烦。例如：
     
-    set.JAFKA_HOME=/opt/apps/jafka-1.2.0
+    set.JAFKA_HOME=/opt/apps/jafka-1.2.1
 
 或者
 
-    set.JAFKA_HOME=C:\jafka-1.2.0
+    set.JAFKA_HOME=C:\jafka-1.2.1
 
 ### Linux x86_64
 

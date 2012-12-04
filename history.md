@@ -2,6 +2,19 @@
 
 [Document](document)>> History
 
+2012-10-04: v1.2.1
+------
+
+* fixed bad data directory [Issues 23](https://github.com/adyliu/jafka/issues/23)
+* add last commit time in python watcher script
+* handle the topic name [Issues 24](https://github.com/adyliu/jafka/issues/24)
+* expose jmx operations for log4j [Issues 25](https://github.com/adyliu/jafka/issues/25)
+* check messages size at server side [Issues 26](https://github.com/adyliu/jafka/issues/26)
+* fixed topic partition probleam [Issues 18](https://github.com/adyliu/jafka/issues/18)
+* update zkclient to 2.0, both supported zookeeper 3.3/3.x [Issues 27](https://github.com/adyliu/jafka/issues/27)
+* update jackson to v1.9.9
+* clean some code warnings
+
 2012-06-25: v1.2.0
 ------
 
