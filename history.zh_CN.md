@@ -11,7 +11,7 @@
 * 增加log4j的JMX的管理 [Issues 25](https://github.com/adyliu/jafka/issues/25)
 * 服务端检测消息的大小 [Issues 26](https://github.com/adyliu/jafka/issues/26)
 * 修正消息分片错误的问题 [Issues 18](https://github.com/adyliu/jafka/issues/18)
-* 更新zkclient至2.0版本，同时支持zookeeper 3.3/3.x [Issues 27](https://github.com/adyliu/jafka/issues/27)
+* 更新zkclient至2.0版本，同时支持zookeeper 3.3/3.4 [Issues 27](https://github.com/adyliu/jafka/issues/27)
 * 更新jackson至1.9.9版本
 * 修正一些其它的代码警告信息
 

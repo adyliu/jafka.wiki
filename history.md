@@ -11,7 +11,7 @@
 * expose jmx operations for log4j [Issues 25](https://github.com/adyliu/jafka/issues/25)
 * check messages size at server side [Issues 26](https://github.com/adyliu/jafka/issues/26)
 * fixed topic partition probleam [Issues 18](https://github.com/adyliu/jafka/issues/18)
-* update zkclient to 2.0, both supported zookeeper 3.3/3.x [Issues 27](https://github.com/adyliu/jafka/issues/27)
+* update zkclient to 2.0, both supported zookeeper 3.3/3.4 [Issues 27](https://github.com/adyliu/jafka/issues/27)
 * update jackson to v1.9.9
 * clean some code warnings
 
