@@ -140,7 +140,7 @@ Windows直接双击jafka.exe即可以命令行方式运行。
     <dependency>
       <groupId>com.sohu.jafka</groupId>
       <artifactId>jafka</artifactId>
-      <version>1.1.0</version>
+      <version>1.2.1</version>
     </dependency>
 
 Maven中央仓库地址: http://repo1.maven.org/maven2/com/sohu/jafka/jafka/

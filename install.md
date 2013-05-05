@@ -149,7 +149,7 @@ Add this dependency in your pom
     <dependency>
       <groupId>com.sohu.jafka</groupId>
       <artifactId>jafka</artifactId>
-      <version>1.1.0</version>
+      <version>1.2.1</version>
     </dependency>
 
 Package in maven repository: http://repo1.maven.org/maven2/com/sohu/jafka/jafka/
