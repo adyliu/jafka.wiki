@@ -2,8 +2,8 @@ Jafka mq is a distributed publish-subscribe messaging system cloning from [Apach
 
 # Overview
 * https://github.com/adyliu/jafka
-* 271KB single jar
-* 3.5MB with all dependencies and configurations
+* 271KB<sup>[1]</sup> single jar
+* 3.5MB<sup>[1]</sup> with all dependencies and configurations
 * So simple, so fast
 
 # Future
@@ -13,14 +13,14 @@ Jafka mq is a distributed publish-subscribe messaging system cloning from [Apach
 * High-throughput (100k/s messages0
 * Distributed messaging system (producers/brokers/consumers)
 * Auto load balancing
-* Simple message format 
+* Simple message format
 
 
 If you are interesting in [scala](http://www.scala-lang.org/), please using the origin kafka at [apache](http://incubator.apache.org/kafka/). Also it has git repository at [github](https://github.com/apache/kafka/).
 
 # News
 
-* [2012-12-04] release [v1.2.1](wiki/history)
+* [v1.2.2](wiki/history) released.
 
 # [Document](wiki/document) | [中文版](wiki/document.zh_CN)
 
@@ -38,3 +38,9 @@ If you are interesting in [scala](http://www.scala-lang.org/), please using the 
 
 
 [Keywords: jafka, kafka, messaging system, mq, jafka mq, sohu]
+
+
+
+    [1] size of version 1.0
+
+

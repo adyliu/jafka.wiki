@@ -2,6 +2,22 @@
 
 [Document](document)>> History
 
+2013-09-05: v1.2.2
+
+* improved the tips while rebalancing failed
+* support timeout for producer client
+* remove auto-reconnecting at the client without error
+* enforce brokerId to be a non-negative integer
+* auto commit the offset before closed the client
+* update log4j/zkclient
+* fixed the broker name on IPv6 machine
+* fixed port checking for test
+* fixed client exception without brokers
+* fixed comress message's offset error for auto commit
+* fixed some spelling mistakes
+* clean some codes and add some comments
+* improved the default log4j formatter
+
 2012-10-04: v1.2.1
 ------
 
