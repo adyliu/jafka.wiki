@@ -3,6 +3,7 @@
 [Document](document)>> History
 
 2013-09-05: v1.2.2
+------
 
 * improved the tips while rebalancing failed
 * support timeout for producer client
