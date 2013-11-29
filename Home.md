@@ -26,8 +26,9 @@ If you are interesting in [scala](http://www.scala-lang.org/), please using the 
 
 * [Quick start](wiki/quickstart)
 * [Hello world](wiki/helloworld)
-* [Configuration](wiki/configuration)
+* [Download](wiki/download)
 * [Installation](wiki/install)
+* [Configuration](wiki/configuration)
 * [Performance](wiki/performance)
 * [JMX](wiki/jmx)
 * [Client](wiki/client)
