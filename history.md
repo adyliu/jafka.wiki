@@ -2,6 +2,13 @@
 
 [Document](document)>> History
 
+2013-11-28: v1.2.3
+-----
+
+* create all log files
+* fixed IndexOutOfBoundsException without partition files
+* fixed java.nio.channels.ClosedByInterruptException before rebalancing
+
 2013-09-05: v1.2.2
 ------
 

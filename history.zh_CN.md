@@ -2,6 +2,13 @@
 
 [文档](document.zh_CN)>> 更新历史
 
+2013-11-28: v1.2.3
+-----
+
+* 预先创建所有分区的日志文件
+* 修正没有分区文件的IndexOutOfBoundsException异常
+* 优化java.nio.channels.ClosedByInterruptException的异常信息
+
 2013-09-05: v1.2.2
 ------
 
