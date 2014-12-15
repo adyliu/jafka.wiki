@@ -6,7 +6,7 @@ Jafka mq is a distributed publish-subscribe messaging system cloning from [Apach
 * 3.5MB<sup>[1]</sup> with all dependencies and configurations
 * So simple, so fast
 
-# Future
+# Feature
 * A full kafka clone (http://incubator.apache.org/kafka)
 * Persisten messaging with O(1)
 * Constant time performance even with TB messages
