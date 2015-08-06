@@ -2,6 +2,20 @@
 
 [Document](document)>> History
 
+2014-11-13: v1.4.0
+------
+
+* ignore jvm shutting down exception on jafka closing
+* print log range for error offset
+* logging the duplication broker that is running
+* upgrade java wrapper to 3.5.22 and support os x
+* retry consumer id with host address
+* update zkclient to 2.1.1
+* fixed consumerid on some machine with unresolved hostname
+* support partial callbackHandler
+* rebalance the new messages on new brokers
+* fixed test bug on autocreated of broker
+
 2013-11-28: v1.2.3
 -----
 

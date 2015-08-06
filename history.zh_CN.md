@@ -2,8 +2,21 @@
 
 [文档](document.zh_CN)>> 更新历史
 
-2013-11-28: v1.2.3
+2014-11-13: v1.4.0
 -----
+
+* 关闭jvm钩子时忽略异常
+* 输出OffsetOutOfRangeException的非法offset范围
+* 重复的broker注册时候输出更多的日志信息
+* 更新java wrapper Service的版本并支持 OS X
+* 获取主机id失败时使用IP地址
+* 更新 zkclient 版本至 2.1.1
+* 修正某些主机上无法获取IP地址的问题
+* 新加入broker时重新负载均衡的优化
+* 修正自动生成broker配置的问题
+
+2013-11-28: v1.2.3
+------
 
 * 预先创建所有分区的日志文件
 * 修正没有分区文件的IndexOutOfBoundsException异常
