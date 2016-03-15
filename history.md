@@ -2,6 +2,15 @@
 
 [Document](document)>> History
 
+2016-03-15: v1.6.0
+----
+
+* add http support (only producer)
+* change install guide
+* remove some unused files
+* change port of jmx to 9094
+* open jmx management default
+
 2014-11-13: v1.4.0
 ------
 

@@ -20,7 +20,7 @@ If you are interesting in [scala](http://www.scala-lang.org/), please using the 
 
 # News
 
-* [v1.4.0](wiki/history) released.
+* [v1.6.0](wiki/history) released.
 
 # [Document](wiki/document) | [中文版](wiki/document.zh_CN)
 
