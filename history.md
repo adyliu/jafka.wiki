@@ -2,6 +2,11 @@
 
 [Document](document)>> History
 
+2016-05-13: v1.6.1
+----
+
+* fixed connect bug of consumer
+
 2016-03-15: v1.6.0
 ----
 
