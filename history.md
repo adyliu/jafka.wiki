@@ -2,6 +2,16 @@
 
 [Document](document)>> History
 
+2016-10-26: v1.6.2
+----
+
+* add a simple producer with string message base zookeeper
+* add a simple consumer with string message base zookeeper
+* upgrade java wrapper service to 3.5.30
+* support macOS 10.12
+* clean code
+
+
 2016-05-13: v1.6.1
 ----
 

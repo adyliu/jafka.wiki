@@ -6,26 +6,40 @@
 
 完整的[安装指南](install.zh_CN)在这里。
 
-最新的发行版地址在：https://github.com/adyliu/jafka/downloads
+最新的发行版地址在：https://github.com/adyliu/jafka/releases ([其它下载地址](https://github.com/adyliu/jafka#download))
 
-    $wget https://github.com/downloads/adyliu/jafka/jafka-1.2.1.tgz
-    $tar xzf jafka-1.2.1.tgz
-    $cd jafka-1.2.1
+    $wget https://github.com/adyliu/jafka/releases/download/1.6.2/jafka-1.6.2.tgz
+    $tar xzf jafka-1.6.2.tgz
+    $cd jafka-1.6.2
 
 可选配置，设置一个环境变量。
-    $export $JAFKA_HOME=/opt/apps/jafka-1.2.1
+
+    $export $JAFKA_HOME=/opt/apps/jafka-1.6.2
+
 以下假设所有操作目录都在$JAFKA_HOME下。
 
 ##Step 2: 启动服务端
 
+拷贝默认配置
+
+    $cp conf/server.properties.sample conf/server.properties
+    $cp conf/log4j.properties.sample bin/log4j.properties
+
 这里启动一个单进程的服务端，使用默认的配置启动即可。由于一些路径使用了相对路径，因此需要在jafka的主目录下运行。
 
     $bash bin/server.sh conf/server.properties
+
 默认情况下，无需任何配置即可运行服务端。这时服务端会将9092端口绑定到所有网卡上。
 
-1.1.0版本以后可以使用自带的wrapper运行。
+    2016-10-26 15:15:05.864 INFO  Server - Starting Jafka server(brokerid=1) 1.6.1
+    2016-10-26 15:15:05.964 INFO  Server - Jafka(brokerid=1) started at *:9092, cost 0 seconds
 
-    $./run.sh console
+broker的id默认是1，TCP端口9092。
+
+
+可以使用自带的wrapper运行(兼容Windows 32/64、Linux 32/64、macOS 32/64)。
+
+    $bin/run.sh console
 
 更多运行方式参考[安装指南](install.zh_CN)
 
@@ -38,6 +52,7 @@
     > 中文中国
 
 producer-console.sh有一些参数，这可以通过执行下面的命令得到。
+
     $bin/producer-console.sh
 
 发送消息只需要在提示符号'>'输入文本即可，没有出错意味着发送成功，直接回车或者输入CTRL+C退出程序。
@@ -51,6 +66,7 @@ producer-console.sh有一些参数，这可以通过执行下面的命令得到�
     $bin/simple-consumer-console.sh --topic demo --server jafka://localhost:9092
     [1] 26: Welcome to jafka
     [2] 48: 中文中国
+
 连接上服务端后，立即就看到有消息消费了。默认情况下simple-consumer-console.sh输出消息的序号（实际上不存在）以及消息的下一个偏移量(offset)。
 
 解压缩后只需要执行上面三条命令就可以完成简单的消息发送和接受演示。这就是一个简单的消息系统。
@@ -119,7 +135,7 @@ producer-console.sh有一些参数，这可以通过执行下面的命令得到�
     }
 
 #### 发送消息
-    
+
 最后发送消息只需要调用producer.send()即可。上述例子中循环发送100次。
 
 
@@ -150,11 +166,11 @@ Jafka 使用zookeeper进行自动broker寻址以及消费者负载均衡。
 
 测试时可以使用一个单进程的zookeeper用于替换zookeeper集群。
 
-    $bin/zookeeper-server.sh conf/zookeeper.properties 
+    $bin/zookeeper-server.sh conf/zookeeper.properties
 
 ###(2)启动Jafka服务端
 
-    $bin/server-single.sh conf/server.properties 
+    $bin/server-single.sh conf/server.properties
     [2012-04-24 12:29:56,526] INFO Starting Jafka server... (com.sohu.jafka.server.Server.java:68)
     [2012-04-24 12:29:56,532] INFO starting log cleaner every 60000 ms (com.sohu.jafka.log.LogManager.java:155)
     [2012-04-24 12:29:56,552] INFO connecting to zookeeper: 127.0.0.1:2181 (com.sohu.jafka.server.Zookeeper.java:80)
@@ -167,8 +183,8 @@ Jafka 使用zookeeper进行自动broker寻址以及消费者负载均衡。
     $bin/producer-console.sh --zookeeper localhost:2181 --topic demo
     Enter you message and exit with empty string.
     > Jafka second day
-    > Jafka use zookeeper to search brokers and consumers                                       
-    > 
+    > Jafka use zookeeper to search brokers and consumers
+    >
 和上面启动的消息发送者类似，只不过这里使用zookeeper配置自动寻找服务端，而不是指定服务端地址。
 
 ###(4)启动消息接受者
@@ -223,7 +239,7 @@ Jafka 使用zookeeper进行自动broker寻址以及消费者负载均衡。
 * 启动线程池消费消息
 
         public static void main(String[] args) throws Exception {
-    
+
             Properties props = new Properties();
             props.put("zk.connect", "localhost:2181");
             props.put("groupid", "test_group");
@@ -238,7 +254,7 @@ Jafka 使用zookeeper进行自动broker寻址以及消费者负载均衡。
             final AtomicInteger count = new AtomicInteger();
             for (final MessageStream<String> stream : streams) {
                 executor.submit(new Runnable() {
-    
+
                     public void run() {
                         for (String message : stream) {
                             System.out.println(count.incrementAndGet() + " => " + message);
@@ -248,7 +264,7 @@ Jafka 使用zookeeper进行自动broker寻址以及消费者负载均衡。
             }
             //
             executor.awaitTermination(1, TimeUnit.HOURS);
-        } 
+        }
 
 所有消息的消费方式几乎都相同，只是消费的topic名称不同而已。
 
