@@ -8,17 +8,24 @@ Full installation guide is [here](install).
 
 Download : https://github.com/adyliu/jafka/downloads
 
-    wget https://github.com/downloads/adyliu/jafka/jafka-1.2.1.tgz
-    tar xzf jafka-1.2.1.tgz
-    cd jafka-1.2.1
+    wget https://github.com/adyliu/jafka/releases/download/1.6.2/jafka-1.6.2.tgz
+    tar xzf jafka-1.6.2.tgz
+    cd jafka-1.6.2
 
 ##Step 2: Start the server
 
+Copy default configurations:
+
+    $cp conf/server.properties.sample conf/server.properties
+    $cp conf/log4j.properties.sample bin/log4j.properties
+
+Now start the server:
+
     bash bin/server.sh conf/server.properties
 
-You can run this using wrapper after v1.1.0.
+You can run this using wrapper after v1.1.0 (Support Windows 32/64、Linux 32/64、macOS 32/64).
 
-    ./run.sh console
+    $bin/run.sh console
 
 More running method at [Install](install)
 
@@ -86,14 +93,14 @@ Now we start the consumer to see these messages.
 ## Using zookeeper
 Jafka use zookeeper to auto-config brokers and consumers.
 
-###(1)First start a zookeeper server. 
+###(1)First start a zookeeper server.
 We use a single-node zookeeper instance for test.
 
-    bin/zookeeper-server.sh conf/zookeeper.properties 
+    bin/zookeeper-server.sh conf/zookeeper.properties
 
 ###(2)Second start the Jafka server.
 
-    bin/server-single.sh conf/server.properties 
+    bin/server-single.sh conf/server.properties
     [2012-04-24 12:29:56,526] INFO Starting Jafka server... (com.sohu.jafka.server.Server.java:68)
     [2012-04-24 12:29:56,532] INFO starting log cleaner every 60000 ms (com.sohu.jafka.log.LogManager.java:155)
     [2012-04-24 12:29:56,552] INFO connecting to zookeeper: 127.0.0.1:2181 (com.sohu.jafka.server.Zookeeper.java:80)
@@ -104,8 +111,8 @@ We use a single-node zookeeper instance for test.
     bin/producer-console.sh --zookeeper localhost:2181 --topic demo
     Enter you message and exit with empty string.
     > Jafka second day
-    > Jafka use zookeeper to search brokers and consumers                                       
-    > 
+    > Jafka use zookeeper to search brokers and consumers
+    >
 
 ###(4)It's the time to consume these messages.
 
@@ -147,7 +154,7 @@ Maybe you want to start many brokers/producers/consumers. OK, just do it. (Tips:
 ####Consumer Code:
 
         public static void main(String[] args) throws Exception {
-    
+
             Properties props = new Properties();
             props.put("zk.connect", "localhost:2181");
             props.put("groupid", "test_group");
@@ -162,7 +169,7 @@ Maybe you want to start many brokers/producers/consumers. OK, just do it. (Tips:
             final AtomicInteger count = new AtomicInteger();
             for (final MessageStream<String> stream : streams) {
                 executor.submit(new Runnable() {
-    
+
                     public void run() {
                         for (String message : stream) {
                             System.out.println(count.incrementAndGet() + " => " + message);
@@ -172,7 +179,7 @@ Maybe you want to start many brokers/producers/consumers. OK, just do it. (Tips:
             }
             //
             executor.awaitTermination(1, TimeUnit.HOURS);
-        } 
+        }
 
 ----
 **It's just simple, right? Just have a try!**
