@@ -2,7 +2,7 @@
 
 [Document](document)>> Quick start
 
-##Step 1: Download the latest package
+## Step 1: Download the latest package
 
 Full installation guide is [here](install).
 
@@ -12,12 +12,12 @@ Download : https://github.com/adyliu/jafka/downloads
     tar xzf jafka-1.6.2.tgz
     cd jafka-1.6.2
 
-##Step 2: Start the server
+## Step 2: Start the server
 
 Copy default configurations:
 
     $cp conf/server.properties.sample conf/server.properties
-    $cp conf/log4j.properties.sample bin/log4j.properties
+    $cp conf/log4j.properties.sample conf/log4j.properties
 
 Now start the server:
 
@@ -29,7 +29,7 @@ You can run this using wrapper after v1.1.0 (Support Windows 32/64、Linux 32/64
 
 More running method at [Install](install)
 
-##Step 3: Send some messages
+## Step 3: Send some messages
 
     bin/producer-console.sh --broker-list 0:localhost:9092 --topic demo
     > Welcome to jafka
@@ -37,14 +37,14 @@ More running method at [Install](install)
 
 Now enter some messages on the screen and exit it with ENTER or CTRL+C.
 
-##Step 4: Start a consumer
+## Step 4: Start a consumer
 Now we start the consumer to see these messages.
 
     bin/simple-consumer-console.sh --topic demo --server jafka://localhost:9092
     [1] 26: Welcome to jafka
     [2] 48: 中文中国
 
-##Step 5: Write some code
+## Step 5: Write some code
 
 ### write a producer client
 
@@ -93,7 +93,7 @@ Now we start the consumer to see these messages.
 ## Using zookeeper
 Jafka use zookeeper to auto-config brokers and consumers.
 
-###(1)First start a zookeeper server.
+### (1)First start a zookeeper server.
 We use a single-node zookeeper instance for test.
 
     bin/zookeeper-server.sh conf/zookeeper.properties
@@ -106,7 +106,7 @@ We use a single-node zookeeper instance for test.
     [2012-04-24 12:29:56,552] INFO connecting to zookeeper: 127.0.0.1:2181 (com.sohu.jafka.server.Zookeeper.java:80)
     [2012-04-24 12:29:56,568] INFO Starting ZkClient event thread. (com.github.zkclient.ZkEventThread.java:64)
 
-###(3)Now start a producer to send some message.
+### (3)Now start a producer to send some message.
 
     bin/producer-console.sh --zookeeper localhost:2181 --topic demo
     Enter you message and exit with empty string.
@@ -114,7 +114,7 @@ We use a single-node zookeeper instance for test.
     > Jafka use zookeeper to search brokers and consumers
     >
 
-###(4)It's the time to consume these messages.
+### (4)It's the time to consume these messages.
 
     bin/consumer-console.sh --zookeeper localhost:2181 --topic demo --from-beginning
     Jafka second day
@@ -122,9 +122,9 @@ We use a single-node zookeeper instance for test.
 
 Maybe you want to start many brokers/producers/consumers. OK, just do it. (Tips: brokerid in broker config must be unique)
 
-###(5)Write some code.
+### (5)Write some code.
 
-####Producer code:
+#### Producer code:
 
        public static void main(String[] args) throws Exception {
             Properties props = new Properties();
@@ -151,7 +151,7 @@ Maybe you want to start many brokers/producers/consumers. OK, just do it. (Tips:
             }
         }
 
-####Consumer Code:
+#### Consumer Code:
 
         public static void main(String[] args) throws Exception {
 
@@ -182,7 +182,7 @@ Maybe you want to start many brokers/producers/consumers. OK, just do it. (Tips:
         }
 
 ----
-**It's just simple, right? Just have a try!**
+** It's just simple, right? Just have a try!**
 
 ----
 Language: [English](quickstart) | [Simple Chinese](quickstart.zh_CN)

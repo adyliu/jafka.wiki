@@ -2,7 +2,7 @@
 
 [文档](document.zh_CN)>> 快速开始
 
-##Step 1: 下载最新的安装包
+## Step 1: 下载最新的安装包
 
 完整的[安装指南](install.zh_CN)在这里。
 
@@ -18,12 +18,12 @@
 
 以下假设所有操作目录都在$JAFKA_HOME下。
 
-##Step 2: 启动服务端
+## Step 2: 启动服务端
 
 拷贝默认配置
 
     $cp conf/server.properties.sample conf/server.properties
-    $cp conf/log4j.properties.sample bin/log4j.properties
+    $cp conf/log4j.properties.sample conf/log4j.properties
 
 这里启动一个单进程的服务端，使用默认的配置启动即可。由于一些路径使用了相对路径，因此需要在jafka的主目录下运行。
 
@@ -43,7 +43,7 @@ broker的id默认是1，TCP端口9092。
 
 更多运行方式参考[安装指南](install.zh_CN)
 
-##Step 3: 发送消息
+## Step 3: 发送消息
 
 使用自带的小命令行就可以发送简单的文本消息。
 
@@ -58,7 +58,7 @@ producer-console.sh有一些参数，这可以通过执行下面的命令得到�
 发送消息只需要在提示符号'>'输入文本即可，没有出错意味着发送成功，直接回车或者输入CTRL+C退出程序。
 
 
-##Step 4: 启动消费者
+## Step 4: 启动消费者
 现在是时候消费刚才发送的消息。
 
 同样Jafka自带一个小程序能够消费简单的文本消息。
@@ -71,7 +71,7 @@ producer-console.sh有一些参数，这可以通过执行下面的命令得到�
 
 解压缩后只需要执行上面三条命令就可以完成简单的消息发送和接受演示。这就是一个简单的消息系统。
 
-##Step 5: 手动编码
+## Step 5: 手动编码
 
 我们希望利用提供的API手动编码能够发送和接受一些消息。
 
@@ -104,6 +104,7 @@ producer-console.sh有一些参数，这可以通过执行下面的命令得到�
         }
     }
 看起来有点复杂，我们简单分解下。
+
 #### 配置参数
 
 首先需要配置服务端的地址。一个jfaka服务端地址格式如下：
@@ -162,13 +163,13 @@ producer-console.sh有一些参数，这可以通过执行下面的命令得到�
 
 Jafka 使用zookeeper进行自动broker寻址以及消费者负载均衡。
 
-###(1)启动zookeeper服务
+### (1)启动zookeeper服务
 
 测试时可以使用一个单进程的zookeeper用于替换zookeeper集群。
 
     $bin/zookeeper-server.sh conf/zookeeper.properties
 
-###(2)启动Jafka服务端
+### (2)启动Jafka服务端
 
     $bin/server-single.sh conf/server.properties
     [2012-04-24 12:29:56,526] INFO Starting Jafka server... (com.sohu.jafka.server.Server.java:68)
@@ -178,7 +179,7 @@ Jafka 使用zookeeper进行自动broker寻址以及消费者负载均衡。
 
 服务端启动后自动向zookeeper注册服务端的信息，例如ip地址、端口、已存在的消息等。
 
-###(3)启动消息发送者
+### (3)启动消息发送者
 
     $bin/producer-console.sh --zookeeper localhost:2181 --topic demo
     Enter you message and exit with empty string.
@@ -187,7 +188,7 @@ Jafka 使用zookeeper进行自动broker寻址以及消费者负载均衡。
     >
 和上面启动的消息发送者类似，只不过这里使用zookeeper配置自动寻找服务端，而不是指定服务端地址。
 
-###(4)启动消息接受者
+### (4)启动消息接受者
 
     $bin/consumer-console.sh --zookeeper localhost:2181 --topic demo --from-beginning
     Jafka second day
@@ -198,11 +199,11 @@ Jafka 使用zookeeper进行自动broker寻址以及消费者负载均衡。
 由于使用zookeeper作为配置中心，因此可以启动更多的服务端、消息发送者、消息接受者。只需要保证都连接zookeeper，并且所有的服务端都有唯一的brokerId(位于server.properties中).
 
 
-###(5)API使用
+### (5)API使用
 
 上面是使用自带的程序发送简单的文本消息。这里利用API来进行开发。
 
-####发送消息
+#### 发送消息
 
        public static void main(String[] args) throws Exception {
             Properties props = new Properties();
@@ -230,7 +231,7 @@ Jafka 使用zookeeper进行自动broker寻址以及消费者负载均衡。
         }
 和不使用zookeeper的消息发送者对比，只需要将服务端配置信息替换成zookeeper连接地址即可。其它完全一致。
 
-####接收消息
+#### 接收消息
 
 接受消息看起来稍微有点复杂，简单来说是如下几步：
 * 配置zookeeper以及客户端groupid
@@ -269,7 +270,7 @@ Jafka 使用zookeeper进行自动broker寻址以及消费者负载均衡。
 所有消息的消费方式几乎都相同，只是消费的topic名称不同而已。
 
 ----
-**是不是很简单，动手试试吧**
+** 是不是很简单，动手试试吧**
 
 ----
 Language: [English](quickstart) | [Simple Chinese](quickstart.zh_CN)
