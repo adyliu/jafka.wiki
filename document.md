@@ -11,7 +11,7 @@
 * [Issues](https://github.com/adyliu/jafka/issues)
 * [History](history)
 * [RoadMap](roadmap)
-
+* [Upgrade](wiki/upgrade)
 
 ----
     * not finished

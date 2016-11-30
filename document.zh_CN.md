@@ -12,6 +12,7 @@
 * [更新历史](history.zh_CN)
 * [路线图](roadmap.zh_CN)
 * [FAQ](faq.zh_CN)
+* [升级](wiki/upgrade.zh_CN)
 
 ----
     * 未完成
