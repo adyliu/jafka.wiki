@@ -8,13 +8,13 @@
 
 最新的发行版地址在：https://github.com/adyliu/jafka/releases ([其它下载地址](https://github.com/adyliu/jafka#download))
 
-    $wget https://github.com/adyliu/jafka/releases/download/1.6.2/jafka-1.6.2.tgz
-    $tar xzf jafka-1.6.2.tgz
-    $cd jafka-1.6.2
+    $wget https://github.com/adyliu/jafka/releases/download/3.0.4/jafka-3.0.4.tgz
+    $tar xzf jafka-3.0.4.tgz
+    $cd jafka-3.0.4
 
 可选配置，设置一个环境变量。
 
-    $export $JAFKA_HOME=/opt/apps/jafka-1.6.2
+    $export $JAFKA_HOME=/opt/apps/jafka-3.0.4
 
 以下假设所有操作目录都在$JAFKA_HOME下。
 
@@ -22,24 +22,21 @@
 
 拷贝默认配置
 
-    $cp conf/server.properties.sample conf/server.properties
-    $cp conf/log4j.properties.sample conf/log4j.properties
+    $ cp conf/server.properties.sample conf/server.properties
+    $ cp conf/log4j.properties.sample conf/log4j.properties
 
-这里启动一个单进程的服务端，使用默认的配置启动即可。由于一些路径使用了相对路径，因此需要在jafka的主目录下运行。
+启动服务端
 
-    $bash bin/server.sh conf/server.properties
+    $bin/run.sh console
 
 默认情况下，无需任何配置即可运行服务端。这时服务端会将9092端口绑定到所有网卡上。
 
-    2016-10-26 15:15:05.864 INFO  Server - Starting Jafka server(brokerid=1) 1.6.1
-    2016-10-26 15:15:05.964 INFO  Server - Jafka(brokerid=1) started at *:9092, cost 0 seconds
+    2017-12-22 16:48:28.660 INFO  Server - Starting Jafka server 3.0.4 (brokerid=1)
+    HttpAdaptor version 3.0.1 started on port 9094
+    2017-12-22 16:48:29.132 INFO  Mx4jLoader - mx4j successfuly loaded
+    2017-12-22 16:48:29.144 INFO  Server - Jafka(brokerid=1) started at *:9092, cost 0 seconds
 
 broker的id默认是1，TCP端口9092。
-
-
-可以使用自带的wrapper运行(兼容Windows 32/64、Linux 32/64、macOS 32/64)。
-
-    $bin/run.sh console
 
 更多运行方式参考[安装指南](install.zh_CN)
 
@@ -47,7 +44,7 @@ broker的id默认是1，TCP端口9092。
 
 使用自带的小命令行就可以发送简单的文本消息。
 
-    $bin/producer-console.sh --broker-list 0:localhost:9092 --topic demo
+    $ bin/producer-console.sh --broker-list 0:localhost:9092 --topic demo
     > Welcome to jafka
     > 中文中国
 
@@ -63,7 +60,7 @@ producer-console.sh有一些参数，这可以通过执行下面的命令得到�
 
 同样Jafka自带一个小程序能够消费简单的文本消息。
 
-    $bin/simple-consumer-console.sh --topic demo --server jafka://localhost:9092
+    $ bin/simple-consumer-console.sh --topic demo --server jafka://localhost:9092
     [1] 26: Welcome to jafka
     [2] 48: 中文中国
 
@@ -171,17 +168,31 @@ Jafka 使用zookeeper进行自动broker寻址以及消费者负载均衡。
 
 ### (2)启动Jafka服务端
 
-    $bin/server-single.sh conf/server.properties
-    [2012-04-24 12:29:56,526] INFO Starting Jafka server... (com.sohu.jafka.server.Server.java:68)
-    [2012-04-24 12:29:56,532] INFO starting log cleaner every 60000 ms (com.sohu.jafka.log.LogManager.java:155)
-    [2012-04-24 12:29:56,552] INFO connecting to zookeeper: 127.0.0.1:2181 (com.sohu.jafka.server.Zookeeper.java:80)
-    [2012-04-24 12:29:56,568] INFO Starting ZkClient event thread. (com.github.zkclient.ZkEventThread.java:64)
+修改conf/server.properties，开启zookeeper自动注册，
+
+    enable.zookeeper=true
+
+现在就可以重新启动server了：
+
+    $ bin/run.sh console
+    2017-12-22 16:57:16.424 INFO  Server - Starting Jafka server 3.0.4 (brokerid=1)
+    2017-12-22 16:57:16.534 INFO  ServerRegister - connecting to zookeeper: 127.0.0.1:2181
+    2017-12-22 16:57:16.602 INFO  ZkEventThread - Starting ZkClient event thread.
+    2017-12-22 16:57:16.654 INFO  ClientCnxn$SendThread - Opening socket connection to server localhost.localdomain/127.0.0.1:2181. Will not attempt to authenticate using SASL (unknown error)
+    2017-12-22 16:57:16.666 INFO  ClientCnxn$SendThread - Socket connection established to localhost.localdomain/127.0.0.1:2181, initiating session
+    2017-12-22 16:57:16.773 INFO  ClientCnxn$SendThread - Session establishment complete on server localhost.localdomain/127.0.0.1:2181, sessionid = 0x1607d6e073c0000, negotiated timeout = 6000
+    2017-12-22 16:57:16.777 INFO  ZkClient - zookeeper state changed (SyncConnected)
+    2017-12-22 16:57:17.046 INFO  Mx4jLoader - mx4j successfuly loaded
+    2017-12-22 16:57:17.047 INFO  ServerRegister - Registering broker /brokers/ids/1
+    HttpAdaptor version 3.0.1 started on port 9094
+    2017-12-22 16:57:17.155 INFO  ServerRegister - Registering broker /brokers/ids/1 succeeded with www.imxylz.com-1513933037047:www.imxylz.com:9092:true
+    2017-12-22 16:57:17.182 INFO  Server - Jafka(brokerid=1) started at *:9092, cost 0 seconds
 
 服务端启动后自动向zookeeper注册服务端的信息，例如ip地址、端口、已存在的消息等。
 
 ### (3)启动消息发送者
 
-    $bin/producer-console.sh --zookeeper localhost:2181 --topic demo
+    $ bin/producer-console.sh --zookeeper localhost:2181 --topic demo
     Enter you message and exit with empty string.
     > Jafka second day
     > Jafka use zookeeper to search brokers and consumers
@@ -190,7 +201,7 @@ Jafka 使用zookeeper进行自动broker寻址以及消费者负载均衡。
 
 ### (4)启动消息接受者
 
-    $bin/consumer-console.sh --zookeeper localhost:2181 --topic demo --from-beginning
+    $ bin/consumer-console.sh --zookeeper localhost:2181 --topic demo --from-beginning
     Jafka second day
     Jafka use zookeeper to search brokers and consumers
 
