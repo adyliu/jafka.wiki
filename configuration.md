@@ -12,6 +12,7 @@ configuration files are in the `conf` of JAFKA_HOME
 - change the `brokerid` to a unique integer for each broker
 - `hostname` is the connection address for client
 - `port` is the bind port for connection address
+- `http.port` is the bind port for http server
 - `log.dir` directory of jafka data files
 
 ## Using zookeeper
