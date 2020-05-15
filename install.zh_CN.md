@@ -1,73 +1,78 @@
 #安装指南
 [文档](document.zh_CN)>>安装指南
-----
-*1.0版本参考* [install.zh_CN.1.0](install.zh_CN.1.0)
+
+---
 
 ## 下载服务包
 
-下载地址：https://github.com/downloads/adyliu/jafka/jafka-1.2.1.tgz
+下载地址：[https://github.com/adyliu/jafka/releases](https://github.com/adyliu/jafka/releases)
+
 目录结构:
 
-    jafka-1.2.1
-    |-- bin
-    |   |-- admin-console.sh
-    |   |-- consumer-console.sh
-    |   |-- dumper.sh
-    |   |-- env.sh
-    |   |-- getoffset-console.sh
-    |   |-- jafka
-    |   |-- jafka64
-    |   |-- jafka.conf
-    |   |-- jafka.exe
-    |   |-- log4j.properties
-    |   |-- optional
-    |   |   |-- libwrapper-linux-x86-32.so
-    |   |   |-- libwrapper-linux-x86-64.so
-    |   |   |-- wrapper.jar
-    |   |   `-- wrapper-windows-x86-32.dll
-    |   |-- producer-console.sh
-    |   |-- run.sh
-    |   |-- server.sh
-    |   |-- simple-consumer-console.sh
-    |   `-- zookeeper-server.sh
-    |-- conf
-    |   |-- log4j.properties.in
-    |   |-- server.properties
-    |   `-- zookeeper.properties
-    |-- data
-    |-- lib
-    |   |-- jackson-core-asl-1.8.5.jar
-    |   |-- jackson-mapper-asl-1.8.5.jar
-    |   |-- jafka-1.2.1.jar
-    |   |-- jopt-simple-4.3.jar
-    |   |-- log4j-1.2.16.jar
-    |   |-- optional
-    |   |   `-- mx4j-tools-3.0.1.jar
-    |   |-- zkclient-1.0.jar
-    |   `-- zookeeper-3.3.5.jar
-    |-- LICENSE
-    |-- logs
-    `-- VERSION
+    jafka-3.0.6
+    ├── LICENSE
+    ├── VERSION
+    ├── bin
+    │   ├── admin-console.sh
+    │   ├── consumer-console.sh
+    │   ├── dumper.sh
+    │   ├── env.sh
+    │   ├── getoffset-console.sh
+    │   ├── jafka-linux-x86-32
+    │   ├── jafka-linux-x86-64
+    │   ├── jafka-macosx-universal-32
+    │   ├── jafka-macosx-universal-64
+    │   ├── jafka-windows-x86-32.exe
+    │   ├── jafka.conf
+    │   ├── optional
+    │   │   ├── libwrapper-linux-x86-32.so
+    │   │   ├── libwrapper-linux-x86-64.so
+    │   │   ├── libwrapper-macosx-universal-32.jnilib
+    │   │   ├── libwrapper-macosx-universal-64.jnilib
+    │   │   ├── wrapper-windows-x86-32.dll
+    │   │   └── wrapper.jar
+    │   ├── producer-console.sh
+    │   ├── run.sh
+    │   ├── server.sh
+    │   ├── simple-consumer-console.sh
+    │   └── zookeeper-server.sh
+    ├── conf
+    │   ├── log4j.properties.sample
+    │   ├── server.properties.sample
+    │   └── zookeeper.properties
+    ├── lib
+    │   ├── jackson-annotations-2.9.0.jar
+    │   ├── jackson-core-2.9.8.jar
+    │   ├── jackson-databind-2.9.8.jar
+    │   ├── jafka-3.0.6.jar
+    │   ├── jopt-simple-5.0.4.jar
+    │   ├── log4j-3.6.07.jar
+    │   ├── netty-all-4.1.36.Final.jar
+    │   ├── optional
+    │   │   └── mx4j-tools-3.0.1.jar
+    │   ├── slf4j-api-1.7.26.jar
+    │   ├── slf4j-log4j12-1.7.26.jar
+    │   ├── zkclient-2.1.2.jar
+    │   └── zookeeper-3.4.9.jar
+    └── logs
 
-
-其中bin目录存放启动脚本，conf目录存放配置文件，data目录存放数据，lib目录存放依赖库，logs目录存放日志，VERSION文件存放版本信息。
-
+其中 bin 目录存放启动脚本，conf 目录存放配置文件，data 目录存放数据，lib 目录存放依赖库，logs 目录存放日志，VERSION 文件存放版本信息。
 
 ## 运行服务
 
-扩展包中只包含了以下Linux/Windows两种平台，其它平台可以参考[Java Service Wrapper](http://wrapper.tanukisoftware.com/doc/english/introduction.html),基本类似。
+扩展包中只包含了以下 Linux/Windows 两种平台，其它平台可以参考[Java Service Wrapper](http://wrapper.tanukisoftware.com/doc/english/introduction.html),基本类似。
 
-在运行之前，建议将jafka.conf中得JAFKA_HOME环境变量修改位绝对路径，减少不必要的麻烦。例如：
-    
-    set.JAFKA_HOME=/opt/apps/jafka-1.2.1
+在运行之前，建议将 jafka.conf 中得 JAFKA_HOME 环境变量修改位绝对路径，减少不必要的麻烦。例如：
+
+set.JAFKA_HOME=/opt/apps/jafka-3.6.0
 
 或者
 
-    set.JAFKA_HOME=C:\jafka-1.2.1
+    set.JAFKA_HOME=C:\jafka-3.6.0
 
 ### Linux x86_64
 
-    [adyliu@adyliu-pc bin]$ ./run.sh 
+    [adyliu@adyliu-pc bin]$ ./run.sh
     Usage: ./run.sh [ console | start | stop | restart | condrestart | status | install | remove | dump ]
 
     Commands:
@@ -99,7 +104,7 @@
 
 ### Linux x86_32
 
-32位的Linux需要将run.sh中的
+32 位的 Linux 需要将 run.sh 中的
 
     #WRAPPER_CMD="./jafka"
     WRAPPER_CMD="./jafka64"
@@ -109,21 +114,21 @@
     WRAPPER_CMD="./jafka"
     #WRAPPER_CMD="./jafka64"
 
-即可。也就是想执行得命令换成32位的二进制。
+即可。也就是想执行得命令换成 32 位的二进制。
 
-运行命令和Linux x86_64相同。
+运行命令和 Linux x86_64 相同。
 
 ### Windows x86_32/x86_64
 
-Windows直接双击jafka.exe即可以命令行方式运行。
+Windows 直接双击 jafka.exe 即可以命令行方式运行。
 
 [完整帮助](http://wrapper.tanukisoftware.com/doc/english/launch-win.html)
 
     jafka -?
 
 安装成服务：
-    
-    jafka -i jafka.conf
+
+jafka -i jafka.conf
 
 运行服务：
 
@@ -140,28 +145,27 @@ Windows直接双击jafka.exe即可以命令行方式运行。
     <dependency>
       <groupId>com.sohu.jafka</groupId>
       <artifactId>jafka</artifactId>
-      <version>1.2.1</version>
+      <version>3.6.0</version>
     </dependency>
 
-Maven中央仓库地址: http://repo1.maven.org/maven2/com/sohu/jafka/jafka/
-
-
+Maven 中央仓库地址: https://repo1.maven.org/maven2/io/jafka/jafka/
 
 ### 其它用法
 
 #### 客户端依赖包
-*    jafka 1.2+
-*    zkclient 1.0+ https://github.com/adyliu/zkclient
-*    zookeeper 3.3.5+ http://zookeeper.apache.org
-*    log4j 1.2+  http://logging.apache.org/log4j/
-*    jackson 1.8.0+ http://jackson.codehaus.org/
-*    mx4j-tools 3.0.1+ [Optional]
 
-----
+- jafka 1.2+
+- zkclient 1.0+ https://github.com/adyliu/zkclient
+- zookeeper 3.3.5+ http://zookeeper.apache.org
+- log4j 1.2+ http://logging.apache.org/log4j/
+- jackson 1.8.0+ http://jackson.codehaus.org/
+- mx4j-tools 3.0.1+ [Optional]
+
+---
 
 ## 源码安装
 
-如果是源码安装，可采用下面的步骤。（适用于1.1+ 版本）
+如果是源码安装，可采用下面的步骤。（适用于 1.1+ 版本）
 
 ###1. 下载源代码
 
@@ -182,8 +186,9 @@ Maven中央仓库地址: http://repo1.maven.org/maven2/com/sohu/jafka/jafka/
 
 ###3. 安装
 
-现在在target/目录下就得到了打包好的安装包jafka-1.x.x.tgz。
+现在在 target/目录下就得到了打包好的安装包 jafka-1.x.x.tgz。
 安装步骤和上面下载发行版安装包相同。
 
-----
+---
+
 Language: [English](install) | [Simple Chinese](install.zh_CN)
